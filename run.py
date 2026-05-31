@@ -96,7 +96,6 @@ if "play_animation" not in st.session_state:
 
 def render_animations():
     # Render the permanent bucket in the top right
-    st.markdown('<div style="position: fixed; top: 40px; right: 60px; font-size: 45px; z-index: 99999;">🪣</div>', unsafe_allow_html=True)
 
     if st.session_state.play_animation == "credit":
         # Money falling INTO the bucket
